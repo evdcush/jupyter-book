@@ -1,3 +1,20 @@
+This repo *was* a fork of jupyter book at [`f226ff5`](https://github.com/jupyter-book/jupyter-book/commit/f226ff528dd271502b276d4d115168e6d7611813).
+
+However, upstream Jupyter Book rewrote git history such that:
+- `master` --> `v1`
+- `next` ("v2") --> `master`
+
+The upstream history rewrite caused this fork (and all others that existed prior to some time Q4-ish (?)) to become disjoint.
+
+In order to retain the commit history of the project, and be able to develop on current JB, this fork had to be detached.
+
+Here is the upstream file tree at the point of divergence (?):
+https://github.com/jupyter-book/jupyter-book/tree/f226ff5
+
+Here is the (current) URL to upstream "v1" docs: https://jupyterbook.org/v1/intro.html
+
+---
+
 # <img src="https://raw.githubusercontent.com/executablebooks/jupyter-book/master/docs/images/logo-square.svg" width=40 /> Jupyter Book
 
 [![Jupyter Book Badge](docs/images/badge.svg)](https://jupyterbook.org)
